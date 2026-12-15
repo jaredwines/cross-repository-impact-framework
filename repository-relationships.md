@@ -1,0 +1,22 @@
+# Repository Relationships
+
+Curated public change-impact relationships. Direction is **source → potential consumer**, not consumer-to-source navigation. Entries are evidence-backed review candidates, not mandatory updates, runtime dependencies, grants of permission, exhaustive inventory or proof of installed state.
+
+Record only verified public repositories with stable GitHub IDs and evidence from actual owning sources. The evidence revisions establish these relationships at initial inspection on December 15, 2026; retrieve applicable current sources and verify pins and compatibility during material impact assessments. Do not churn this record for ordinary upstream commits. If an entry becomes stale or nonpublic, stop affected public disclosure and correct through authorized maintenance; disclose residual exposure in public history without unauthorized history rewriting.
+
+## Initial verified public relationships
+
+| Source (stable ID) | Consumer (stable ID) | Type and source scope | Owning consumer evidence |
+| --- | --- | --- | --- |
+| [Optimon](https://github.com/jaredwines/optimon) (1493170678) | [Concept Tickets](https://github.com/jaredwines/concept-tickets) (1494529243) | Methodology reference; universal-ai-planning-process.md and planning handoff | [project-system.md](https://github.com/jaredwines/concept-tickets/blob/4a09be7aafaf0532da703a368432d6c0d1c6af35/project-system.md) |
+| [Project Source Framework](https://github.com/jaredwines/project-source-framework) (1493034398) | [Concept Tickets](https://github.com/jaredwines/concept-tickets) (1494529243) | Documented source integration; project-source-workflow.md, installation and recovery contracts; actual installation and pin require independent verification | [README.md](https://github.com/jaredwines/concept-tickets/blob/4a09be7aafaf0532da703a368432d6c0d1c6af35/README.md) |
+| [Universal README Template](https://github.com/jaredwines/universal-readme-template) (1493289171) | [Project Source Framework](https://github.com/jaredwines/project-source-framework) (1493034398) | Optional documentation compatibility reference; readme-template.md, entry point and eligibility | [README.md](https://github.com/jaredwines/project-source-framework/blob/a7c3af4d6e54fb98159d921dd65971ef7cc0fafc/README.md) |
+| [Optimon](https://github.com/jaredwines/optimon) (1493170678) | [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) (1497518367) | Methodology and audit references; paths, invocation and authorization boundaries | [custom-instructions.md](https://github.com/jaredwines/chatgpt-custom-instructions/blob/57e642b8704365cbc2afd785d668d55ad3653013/custom-instructions.md) |
+| [AI Project Registry](https://github.com/jaredwines/ai-projects) (1494884167) | [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) (1497518367) | Navigation reference; README routing contract and repository URL; ordinary directory edits do not require instruction updates | [custom-instructions.md](https://github.com/jaredwines/chatgpt-custom-instructions/blob/57e642b8704365cbc2afd785d668d55ad3653013/custom-instructions.md) |
+| [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) (1497518367) | [AI Project Registry](https://github.com/jaredwines/ai-projects) (1494884167) | Directory entry; visibility, lifecycle, entry point and material purpose changes only | [README.md](https://github.com/jaredwines/ai-projects/blob/96401e3731c7879cb989fc53cf76a1969aa3799f/README.md) |
+
+## Maintenance
+
+For additions or material corrections verify public visibility, actual stable IDs, direction, type, relevant source paths/contracts and owning-consumer evidence at an exact revision. Preserve applicable content pins and distinguish references from actual installations. Include only verified relationships; unverified candidates remain in the authorized review report. Do not copy other projects' governing policies or private relationships here. Keep private evidence in its authorized private context.
+
+The two-way navigation relationship between the registry and Custom Instructions is not a requirement for mutual commits. Follow the [canonical workflow](cross-repository-impact-workflow.md) to evaluate actual changes, stop cycles and request separate authorization for necessary downstream changes. Use Git history for record maintenance rather than a duplicate update ledger.
