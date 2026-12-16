@@ -26,7 +26,7 @@ Resolve the URL to the verified canonical repository when adapting this instruct
 
 Identify the authorized change, consult relevant relationships, assess the actual diff and report only meaningful effects. Reuse evidence from a prepublication assessment when reconciling the published change.
 
-The [AI Project Registry](https://github.com/jaredwines/ai-projects) is optional navigation, not a dependency graph or source of authority. CRIF does not supersede project governance, revision pins or native maintenance procedures. Known projects remain independently operational.
+The [AI Project Registry (APR)](https://github.com/jaredwines/ai-project-registry) is optional navigation, not a dependency graph or source of authority. CRIF does not supersede project governance, revision pins or native maintenance procedures. Known projects remain independently operational.
 
 ## Maintenance and Recovery
 
